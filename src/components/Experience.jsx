@@ -39,13 +39,17 @@ function linkifyBullet(text) {
 
 /* ── Single timeline card ────────────────────────────────── */
 function ExperienceCard({ entry, delay }) {
-  const isIncoming = entry.status === 'incoming';
+  const isUpcoming = entry.status === 'upcoming';
+  const isCurrent = entry.status === 'current';
 
   return (
     <div className="timeline-entry">
       {/* Timeline node */}
       <span
-        className={'timeline-node ' + (isIncoming ? 'is-incoming' : 'is-past')}
+        className={
+          'timeline-node ' +
+          (isUpcoming ? 'is-upcoming' : isCurrent ? 'is-current' : 'is-past')
+        }
         aria-hidden="true"
       />
 
@@ -57,8 +61,10 @@ function ExperienceCard({ entry, delay }) {
             <div className="exp-header-left">
               <div className="exp-title-row">
                 <h3 className="exp-title">{entry.title}</h3>
-                {isIncoming && (
-                  <span className="exp-status-tag">incoming</span>
+                {(isUpcoming || isCurrent) && (
+                  <span className="exp-status-tag">
+                    {isUpcoming ? 'upcoming' : 'current'}
+                  </span>
                 )}
               </div>
               <p className="exp-company">

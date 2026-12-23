@@ -44,12 +44,16 @@
   transform: translateX(-1px); /* centre on the 2px line */
 }
 
-/* incoming (Japan): filled aqua + pulse ring */
-.timeline-node.is-incoming {
+/* upcoming (Japan): filled aqua + pulse ring */
+.timeline-node.is-upcoming {
   background: var(--accent);
   border: 2px solid var(--accent);
   box-shadow: 0 0 0 0 var(--glow);
   animation: nodePulse 2.4s ease-out infinite;
+}
+.timeline-node.is-current {
+  background: var(--accent);
+  border: 2px solid var(--accent);
 }
 @keyframes nodePulse {
   0%   { box-shadow: 0 0 0 0 var(--glow); }
@@ -57,7 +61,7 @@
   100% { box-shadow: 0 0 0 0 transparent; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .timeline-node.is-incoming { animation: none; }
+  .timeline-node.is-upcoming { animation: none; }
 }
 
 /* past: hollow circle */
@@ -113,7 +117,7 @@
   flex-shrink: 0;
 }
 
-/* incoming pill */
+/* status pill */
 .exp-status-tag {
   display: inline-flex;
   align-items: center;

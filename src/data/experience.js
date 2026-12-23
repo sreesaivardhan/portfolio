@@ -1,7 +1,7 @@
 export const experience = [
   {
     id: 'human-resocia',
-    status: 'incoming',
+    status: 'upcoming',
     title: 'Engineer (GIT)',
     company: 'Human Resocia Co., Ltd.',
     location: 'Japan',
@@ -11,6 +11,21 @@ export const experience = [
     bullets: [
       'Secured a non-fixed-term engineering position through the university recruitment process.',
       'Preparing for the transition to professional engineering in Japan, including Japanese-language training.',
+    ],
+    stack: [],
+  },
+  {
+    id: 'blooming-buds',
+    status: 'current',
+    title: 'Software Development Intern',
+    company: 'Blooming Buds IT Solutions Pvt. Ltd.',
+    location: 'Bengaluru, India',
+    period: 'Dec 2026 – Jun 2027',
+    summary:
+      'Software Development Intern in the Product Development team at Blooming Buds IT Solutions, working on-site in Bengaluru as part of a six-month internship.',
+    bullets: [
+      'Writing, testing, debugging, and maintaining software code alongside the engineering team.',
+      'Contributing to product development work in a professional engineering environment.',
     ],
     stack: [],
   },
